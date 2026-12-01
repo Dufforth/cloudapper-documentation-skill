@@ -2,6 +2,12 @@
 
 CloudApper Documentation Skill. Newest first. Patch for added content, minor for structural changes.
 
+## v1.4.1 (2026-12-01)
+
+**Why:** Customer UAT should focus on core features.
+
+**Changed:** `references/uat-test-documentation.md`: UAT Appendix A is a core feature coverage table; non-core requirements are verified by the project team; full per-requirement coverage stays in the functional test document.
+
 ## v1.4.0 (2026-12-01)
 
 **Why:** Test documents were written in ad-hoc formats; every test request must follow ISO/IEC/IEEE 29119-3.
