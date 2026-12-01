@@ -2,6 +2,12 @@
 
 CloudApper Documentation Skill. Newest first. Patch for added content, minor for structural changes.
 
+## v1.4.0 (2026-12-01)
+
+**Why:** Test documents were written in ad-hoc formats; every test request must follow ISO/IEC/IEEE 29119-3.
+
+**Changed:** `references/uat-test-documentation.md` gains "Scope: every test deliverable follows this standard (always)" (request to 29119-3 item to template section; header, ID, column, coverage and result rules; functional and internal-companion structure). Template gains Appendix A requirement coverage and Appendix B open points. SKILL.md table row and description now cover any test document (functional, regression, coverage, readiness, completion); PM guide wording shortened to keep the description under 1,024 characters.
+
 ## v1.3.1 (2026-11-10)
 
 **Changed:** repository is public; README contributing note updated (no access request needed to use it).

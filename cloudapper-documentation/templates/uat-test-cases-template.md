@@ -48,3 +48,15 @@ Recommendation: Go / Go with conditions / No go.
 |---|---|---|---|
 | Customer owner | | | |
 | Project manager | | | |
+
+## Appendix A. Requirement coverage
+
+| Requirement | Priority | Build state | Test cases | Notes |
+|---|---|---|---|---|
+| FR-01 | Must | Yes | TC-01, TC-02 (negative) | |
+
+## Appendix B. Open points
+
+| # | Point | Why it matters |
+|---|---|---|
+| 1 | | |
