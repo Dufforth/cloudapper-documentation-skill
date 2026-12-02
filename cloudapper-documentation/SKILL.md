@@ -62,3 +62,5 @@ This skill produces the documents a CloudApper solution needs across its life: *
 ## Maintaining this skill
 
 Edit in place. Add, don't remove: extend a section or add a dated note next to an older finding. Keep everything generic. Contributions arrive through pull requests (see the repository's `CONTRIBUTING.md`).
+
+**Self-improving (every conversation):** when a documentation task teaches a generic lesson (a correction from the user, a check that caught or missed a gap, a structure that worked), add it to the matching reference, template or `evals/` file before the conversation ends, and write one line to `CHANGELOG.pending.md` at the repository root: `- (date) <file>: <what>. Why: <reason>`. A grader failure that keeps recurring becomes a new check in `evals/<type>.md` (or a D check in `scripts/check_doc.py` when a script can test it). The end-of-reply hook bumps the patch version, moves the note into `CHANGELOG.md`, commits and pushes. To set the version yourself (minor for structure), edit `VERSION` and `CHANGELOG.md` directly; the hook then commits without bumping again. Project facts never go here.

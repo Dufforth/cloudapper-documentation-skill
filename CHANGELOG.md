@@ -2,6 +2,12 @@
 
 CloudApper Documentation Skill. Newest first. Patch for added content, minor for structural changes.
 
+## v1.7.1 (2026-12-02)
+
+**Why:** (2026-12-02) SKILL.md Maintaining: self-improving rule (lessons and recurring grader failures become references, templates or eval checks; pending note; the end-of-reply hook versions, logs, commits and pushes). Why: the skill only improved when a session was asked to change it.
+
+**Changed:** `cloudapper-documentation/SKILL.md`
+
 ## v1.7.0 (2026-12-02)
 
 **Why:** The PM guide pilot showed the checks catch real gaps cheaply; the other deliverables had the same exposure. Running the script on existing sample documents found real deviations (test result codes outside the allowed set, non-standard test case columns, business objectives and non-functional requirements without numbers, unlinked IDs) with no false positives after tuning.
