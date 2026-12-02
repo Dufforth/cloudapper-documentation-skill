@@ -2,6 +2,14 @@
 
 CloudApper Documentation Skill. Newest first. Patch for added content, minor for structural changes.
 
+## v1.7.0 (2026-12-02)
+
+**Why:** The PM guide pilot showed the checks catch real gaps cheaply; the other deliverables had the same exposure. Running the script on existing sample documents found real deviations (test result codes outside the allowed set, non-standard test case columns, business objectives and non-functional requirements without numbers, unlinked IDs) with no false positives after tuning.
+
+**Added:** `evals/technical-guide.md`, `evals/uat-test-cases.md`, `evals/brd.md`, `evals/srs.md` (script checks plus 10 grader checks each).
+
+**Changed:** `scripts/check_doc.py`: the four new document types; type-specific checks (required tables, per-row tests read only from the defining table); header keys may be patterns; placeholders inside code spans ignored; more ID prefixes (BO, StR, BR, FR, NFR, IF, TC, CON, DEP). SKILL.md lists the covered types.
+
 ## v1.6.0 (2026-12-02)
 
 **Why:** Documents were checked only by the session that wrote them, so missing sections, unlinked IDs, unexplained jargon and contradictions between sections reached the reader. A pilot on one PM guide found 5 real gaps (2 by script, 3 by a clean-context grader) at about 75k grader tokens per round.
