@@ -2,6 +2,14 @@
 
 CloudApper Documentation Skill. Newest first. Patch for added content, minor for structural changes.
 
+## v1.6.0 (2026-12-02)
+
+**Why:** Documents were checked only by the session that wrote them, so missing sections, unlinked IDs, unexplained jargon and contradictions between sections reached the reader. A pilot on one PM guide found 5 real gaps (2 by script, 3 by a clean-context grader) at about 75k grader tokens per round.
+
+**Added:** `evals/pm-guide.md` (9 script checks, 10 grader checks, run order, three-round stop); `scripts/check_doc.py` (D checks per document type; required sections read from the template; skips diagrams and the message-template section for placeholders).
+
+**Changed:** SKILL.md Output defaults: pass/fail evals before delivering.
+
 ## v1.5.0 (2026-12-02)
 
 **Why:** Readers could not tell what an ID such as Q41 or C-01 meant without searching another document. Linked IDs are now mandatory in every project.
