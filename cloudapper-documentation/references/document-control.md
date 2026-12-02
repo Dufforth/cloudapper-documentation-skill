@@ -51,6 +51,18 @@ Then:
 | F-nn | Finding | Technical guide, analysis report |
 | R-nn | Risk | PM guide |
 
+### Linked ID references (mandatory, added 2026-12-02)
+
+Readers must be able to understand an ID where it is used, without searching for it.
+
+- **Every mention of an ID is a link** to the row that defines it, in the same document or another one, with the definition text as the link title (shown on hover): `[Q41](../docs/Open-Questions.md#q41 "Q41: Which UKG fields hold … ?")`. This applies to every ID: the standard prefixes above and any project prefix (Qn questions, C-n conflicts, A-n actions, DEC-n decisions, G-n gaps…).
+- **The defining row carries an anchor** in its first cell: `| <a id="q41"></a>Q41 | … |`. Anchor = the ID in lower case.
+- **The ID in its own defining row stays unlinked**; other IDs in that row are linked.
+- **Title text:** the first one or two cells after the ID, Markdown removed, double quotes turned into single quotes, cut at about 230 characters.
+- **Not linked:** code spans, code blocks (diagrams), text to paste into an email or another system (local links break there).
+- **How:** `python scripts/link_ids.py --def "<ID regex>=<defining file>" … --files <documents> [--plain-between-rules <email draft>]`. It adds anchors and links, keeps existing ones, is safe to re-run, and lists references with no definition row (fix those or define them). PDF exports keep the links; the hover title shows only in Markdown/HTML viewers.
+- **Before delivery:** run it on every document that mentions IDs; a second run must add no links.
+
 ## Storage
 
 Keep documents with the project, in Markdown, versioned. Generate PDF only when requested; the PDF carries the same version as the Markdown it was built from.

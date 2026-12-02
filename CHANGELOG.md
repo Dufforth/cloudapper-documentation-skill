@@ -2,6 +2,14 @@
 
 CloudApper Documentation Skill. Newest first. Patch for added content, minor for structural changes.
 
+## v1.5.0 (2026-12-02)
+
+**Why:** Readers could not tell what an ID such as Q41 or C-01 meant without searching another document. Linked IDs are now mandatory in every project.
+
+**Added:** `scripts/link_ids.py`: adds `<a id>` anchors to defining table rows and turns every ID reference into a link with the definition as hover title; skips code, existing links and email-paste blocks; safe to re-run; lists IDs with no definition.
+
+**Changed:** SKILL.md Output defaults (mandatory linked IDs); `references/document-control.md` new "Linked ID references"; `references/style-and-diagrams.md` quality checklist item.
+
 ## v1.4.1 (2026-12-01)
 
 **Why:** Customer UAT should focus on core features.

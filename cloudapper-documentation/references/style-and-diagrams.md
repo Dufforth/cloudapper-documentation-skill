@@ -60,6 +60,7 @@ For analysis reports, test reports or reviews meant to be shared, copy `template
 - [ ] Every screenshot: loaded, 1920 × 1080, personal data blurred.
 - [ ] No credentials, tokens, webhook URLs or customer personal data in the text.
 - [ ] Every finding has evidence and a date; every body mention links to an F-xx or R-xx.
+- [ ] Every ID reference (Qn, C-n, A-n, F-nn, FR-nn, R-nn, project prefixes) links to its defining row with a hover title (`scripts/link_ids.py`, `document-control.md` "Linked ID references"); a second run adds no links.
 - [ ] Names match the app exactly.
 - [ ] Diagrams render and are readable at page width.
 - [ ] Open questions have why / what for.
