@@ -62,3 +62,11 @@ Rules:
 | Sign-off | Customer owner, PM, date |
 
 Update the SRS traceability matrix with the TC results.
+
+## Customer user-testing variant (added 2026-12-03)
+
+When the customer asks for a non-technical test reference for its own users (nobody fills it on paper), write a companion document next to the full functional test document:
+- Per case: heading `TC-nn <plain name>` and a two-column block with four rows: What this test checks / Before you start / Steps / What you should see. No Actual, Pass/Fail or Tester columns, no build-state appendix, no completion summary (they stay in the full document).
+- Keep only cases a business user can run and judge from screens; leave out internal-processing checks (run logs, queues, credentials), cases needing a controlled setup by the project team, functions not built, and cases whose expected result is still "to verify" (or keep them and say so; ask the owner which). Keep the TC numbers so both documents trace, and say once in the intro that missing numbers are run by the project team.
+- Intro in plain terms: purpose, who tests, environment and roles, overnight timing, test data prefix, where things are, the policy values in words.
+- `check_doc.py uat-test-cases` then fails D1 (no plan/summary sections) and D10 (columns) by design; record that as tailoring.
