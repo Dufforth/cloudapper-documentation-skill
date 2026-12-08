@@ -2,6 +2,12 @@
 
 CloudApper Documentation Skill. Newest first. Patch for added content, minor for structural changes.
 
+## v1.7.4 (2026-12-08)
+
+**Why:** content update.
+
+**Changed:** `cloudapper-documentation/scripts/md2pdf.py`
+
 ## v1.7.3 (2026-12-08)
 
 **Why:** content update.

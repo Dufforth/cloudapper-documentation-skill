@@ -30,6 +30,8 @@ code { font-family: Consolas, monospace; font-size: 8.6pt; background: #eef2f7; 
 a { color: #0b5cd5; text-decoration: none; }
 hr { border: none; border-top: 1px solid #c9d3e0; margin: 18px 0; }
 ul { padding-left: 18px; }
+img { display: block; max-width: 100%; max-height: 235mm; width: auto; height: auto; margin: 6px auto 10px; border: 1px solid #d5dce6; break-inside: avoid; page-break-inside: avoid; }
+p:has(> img) { break-inside: avoid; }
 """
 
 MD_LINK_TARGET = re.compile(r"\(([\w.-]+)\.md(#[^)]*)?\)")
