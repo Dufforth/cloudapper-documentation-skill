@@ -1,1 +1,2 @@
 - (2026-12-03) references/uat-test-documentation.md: customer user-testing variant (plain per-case block, no result columns, user-checkable cases only, TC numbers kept). Why: customers asked for a non-technical tester reference beside the full functional test doc.
+- (2026-12-08) references/style-and-diagrams.md: screenshot blur by field label/column, verify by DOM count, mask probe output. Why: pattern-only blur missed separate first/last name fields in an employee detail panel of a customer user guide.

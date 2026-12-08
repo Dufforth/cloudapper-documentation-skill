@@ -54,6 +54,12 @@ For analysis reports, test reports or reviews meant to be shared, copy `template
 
 `python scripts/md2pdf.py <file.md>` converts plain Markdown with headless Chrome (Python `markdown` package; edit the Chrome path at the top of the script if Chrome is installed elsewhere). Use `md-to-pdf.js` when the document has Mermaid diagrams.
 
+### Blurring personal data in screenshots (added 2026-12-08)
+- Blur **by field label or column name**, not only by text pattern. A "Last, First" or email pattern misses separate First Name / Last Name / Full Name fields in detail panels, single-word names, and panel titles that show the record name.
+- List screens: blur every cell of the personal-data columns (employee, person number, names, supervisor, email, recipients, subject, notes, free-text logs). Detail panels: blur the value container under each personal-data label, plus the panel title.
+- Verify in the page before the screenshot: count values under personal-data labels that are not inside a blurred element (expect 0). A blur count alone does not prove coverage, and a visual check of one sample does not cover other screen types.
+- Do not print raw page text while probing; mask letters and digits so real names never reach notes or logs.
+
 ## Quality checklist before delivery
 
 - [ ] Sections 2 and 3 (technical guide) or section 1 (PM guide) make sense on their own.

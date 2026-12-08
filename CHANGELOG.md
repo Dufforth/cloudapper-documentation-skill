@@ -2,6 +2,12 @@
 
 CloudApper Documentation Skill. Newest first. Patch for added content, minor for structural changes.
 
+## v1.7.3 (2026-12-08)
+
+**Why:** content update.
+
+**Changed:** `cloudapper-documentation/references/style-and-diagrams.md`
+
 ## v1.7.2 (2026-12-03)
 
 **Why:** content update.
